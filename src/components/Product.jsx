@@ -1,13 +1,15 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link, Outlet } from 'react-router-dom'
+import Login from './Login';
+import Button from 'react-bootstrap/Button';
 
 const Product = () => {
+ 
+
   return (
     <div>
-        <h1>Product</h1>
+       
         <Outlet/>
-        <Link to = "list">List</Link> 
-        <Link to = "details">details</Link>
 
     </div>
   )

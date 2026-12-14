@@ -18,9 +18,7 @@ const Todoapp = () => {
   // Checked change
   const handleChecked = (id) => {
     const newListItem = Items.map((item) =>
-      item.id === id
-        ? { ...item, checked: !item.checked }
-        : item
+      item.id === id ? { ...item, checked: !item.checked } : item,
     );
 
     setItems(newListItem);
@@ -37,12 +35,12 @@ const Todoapp = () => {
 
   // Handle delete
   const handledelete = (id) => {
-    const newdeleteitem = Items
-      .filter((item) => item.id !== id)
-      .map((item, index) => ({
+    const newdeleteitem = Items.filter((item) => item.id !== id).map(
+      (item, index) => ({
         ...item,
         id: index + 1,
-      }));
+      }),
+    );
 
     setItems(newdeleteitem);
   };
@@ -53,9 +51,7 @@ const Todoapp = () => {
 
     if (Isediting) {
       const newupdetelist = Items.map((item) =>
-        item.id === currenteleID
-          ? { ...item, label: newItem }
-          : item
+        item.id === currenteleID ? { ...item, label: newItem } : item,
       );
 
       setItems(newupdetelist);
@@ -84,7 +80,7 @@ const Todoapp = () => {
 
   return (
     <main>
-      <section>
+      <section className="dototext">
         <div>
           <form onSubmit={handleSubmit}>
             <input
@@ -95,11 +91,7 @@ const Todoapp = () => {
             />
 
             <button type="submit">
-              {Isediting ? (
-                <CiSaveDown2 />
-              ) : (
-                <IoMdAddCircleOutline />
-              )}
+              {Isediting ? <CiSaveDown2 /> : <IoMdAddCircleOutline />}
             </button>
           </form>
         </div>

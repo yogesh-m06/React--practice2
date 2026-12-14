@@ -13,7 +13,7 @@ const Login = () => {
   return (
     <div>
       <h1>Login - {newuser}</h1>
-      <button onClick={handlenavigate}> Move to home</button>
+      <button  variant = 'primary' onClick={handlenavigate} className='movebox'> Move to home</button>
     
     </div>
   )
